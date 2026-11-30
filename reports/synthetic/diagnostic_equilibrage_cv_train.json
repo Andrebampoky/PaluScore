@@ -1,0 +1,132 @@
+{
+  "title": "PaluScore — diagnostic class_weight sur données synthétiques",
+  "training_data_only": true,
+  "final_test_used_for_fit_or_selection": false,
+  "dataset_sha256": "5a5ca72f39b870e7ef3dca294699e844fc1e65893bf227a259ad0034acf8a1cd",
+  "selection_protocol": {
+    "outer_split": "StratifiedGroupKFold 5 plis, seed 42; même fold que le notebook",
+    "outer_train_rows": 2489,
+    "outer_train_positive_count": 135,
+    "outer_train_group_count": 80,
+    "inner_validation": "StratifiedGroupKFold 5 plis sur outer train uniquement, seed 42",
+    "criterion": "moyenne de Recall@10%; aucun modèle exporté"
+  },
+  "unweighted_reference_cv": {
+    "logistic_regression_unweighted": {
+      "recall_at_10pct_mean": 0.1041576354679802,
+      "recall_at_10pct_std": 0.0643913557372681,
+      "average_precision_mean": 0.0628840599040181,
+      "roc_auc_mean": 0.5054772519102299,
+      "source": "CV groupée train du notebook canonique; seules les colonnes CV sont lues."
+    },
+    "random_forest_unweighted": {
+      "recall_at_10pct_mean": 0.1104433497536945,
+      "recall_at_10pct_std": 0.0547712699677528,
+      "average_precision_mean": 0.0623652335701141,
+      "roc_auc_mean": 0.5126736254933266,
+      "source": "CV groupée train du notebook canonique; seules les colonnes CV sont lues."
+    },
+    "dummy_prior": {
+      "recall_at_10pct_mean": 0.1008374479941004,
+      "recall_at_10pct_std": 0.0005959382873395,
+      "average_precision_mean": 0.0542430356694665,
+      "roc_auc_mean": 0.5,
+      "source": "CV groupée train du notebook canonique; seules les colonnes CV sont lues."
+    }
+  },
+  "balanced_cv": {
+    "logistic_regression_balanced": {
+      "recall_at_10pct": {
+        "mean": 0.08815763546798029,
+        "std": 0.06318664504784718,
+        "fold_values": [
+          0.07142857142857142,
+          0.07142857142857142,
+          0.16,
+          0.0,
+          0.13793103448275862
+        ]
+      },
+      "average_precision": {
+        "mean": 0.0642047362709014,
+        "std": 0.010130509905906436,
+        "fold_values": [
+          0.07116605566521622,
+          0.06993091361456907,
+          0.0652251310376285,
+          0.04652800208622777,
+          0.06817357895086537
+        ]
+      },
+      "roc_auc": {
+        "mean": 0.5034605178251123,
+        "std": 0.043877463431727916,
+        "fold_values": [
+          0.5318045112781955,
+          0.4837890065845978,
+          0.48785562632696394,
+          0.4510561797752809,
+          0.5627972651605231
+        ]
+      },
+      "brier": {
+        "mean": 0.24124571595314737,
+        "std": 0.00440151444098619,
+        "fold_values": [
+          0.24534044561599533,
+          0.24478484765975586,
+          0.240172751369219,
+          0.23439265528539668,
+          0.24153787983536992
+        ]
+      }
+    },
+    "random_forest_balanced": {
+      "recall_at_10pct": {
+        "mean": 0.0964039408866995,
+        "std": 0.0409774942980632,
+        "fold_values": [
+          0.14285714285714285,
+          0.03571428571428571,
+          0.12,
+          0.08,
+          0.10344827586206896
+        ]
+      },
+      "average_precision": {
+        "mean": 0.06208095932096499,
+        "std": 0.009415557548569995,
+        "fold_values": [
+          0.06959572942165046,
+          0.04959487954621565,
+          0.059733310152057816,
+          0.05832619899378612,
+          0.07315467849111491
+        ]
+      },
+      "roc_auc": {
+        "mean": 0.5182567930703991,
+        "std": 0.03674291787103728,
+        "fold_values": [
+          0.5550375939849624,
+          0.4631047809905526,
+          0.5028025477707008,
+          0.5253033707865169,
+          0.5450356718192628
+        ]
+      },
+      "brier": {
+        "mean": 0.16862492912498234,
+        "std": 0.004957587072378025,
+        "fold_values": [
+          0.17233319144592232,
+          0.16864572593214153,
+          0.17289432378083544,
+          0.16048181069374565,
+          0.1687695937722666
+        ]
+      }
+    }
+  },
+  "interpretation": "Class weighting does not reliably raise grouped CV Recall@10% above the unweighted models or the random reference. It changes probability scale and worsens Brier; no balanced model was selected or evaluated on the final test."
+}

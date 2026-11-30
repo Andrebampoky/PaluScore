@@ -1,0 +1,21 @@
+child_id,age_months,recent_fever,bednet_available,bednet_use,age_group,sex,residence_type,region,district
+SYN-42026-000001,33.0,0.0,1.0,1.0,24-35,Féminin,Rural,Tambacounda,Tambacounda
+SYN-42026-000002,37.0,1.0,1.0,1.0,36-47,Féminin,Urbain,Kédougou,Salemata
+SYN-42026-000005,57.0,0.0,1.0,0.0,48-59,Féminin,Rural,Kolda,Kolda
+SYN-42026-000006,41.0,0.0,0.0,0.0,36-47,Féminin,Rural,Tambacounda,Tambacounda
+SYN-42026-000007,15.0,0.0,1.0,1.0,12-17,Féminin,Rural,Tambacounda,Koumpentoum
+SYN-42026-000008,27.0,0.0,0.0,0.0,24-35,Masculin,Rural,Tambacounda,Makacoulibantang
+SYN-42026-000009,15.0,0.0,0.0,0.0,12-17,Masculin,Rural,Kolda,Medina Yoro Foulah
+SYN-42026-000010,57.0,0.0,1.0,1.0,48-59,Masculin,Rural,Tambacounda,Goudiry
+SYN-42026-000011,25.0,1.0,0.0,0.0,24-35,Masculin,Rural,Kédougou,Kédougou
+SYN-42026-000013,39.0,0.0,0.0,0.0,36-47,Masculin,Rural,Tambacounda,Kidira
+SYN-42026-000015,23.0,0.0,0.0,0.0,18-23,Masculin,Rural,Kédougou,Kédougou
+SYN-42026-000016,26.0,0.0,1.0,1.0,24-35,Masculin,Rural,Kolda,Medina Yoro Foulah
+SYN-42026-000017,28.0,0.0,1.0,1.0,24-35,Féminin,Rural,Kolda,Medina Yoro Foulah
+SYN-42026-000018,20.0,0.0,0.0,0.0,18-23,Masculin,Rural,Kolda,Velingara
+SYN-42026-000019,28.0,0.0,0.0,0.0,24-35,Féminin,Rural,Kolda,Velingara
+SYN-42026-000020,21.0,0.0,1.0,1.0,18-23,Masculin,Rural,Kolda,Velingara
+SYN-42026-000021,48.0,0.0,1.0,0.0,48-59,Masculin,Rural,Kolda,Velingara
+SYN-42026-000022,31.0,0.0,1.0,1.0,24-35,Féminin,Rural,Tambacounda,Tambacounda
+SYN-42026-000023,50.0,1.0,1.0,0.0,48-59,Masculin,Rural,Tambacounda,Diankemakha
+SYN-42026-000024,14.0,0.0,1.0,0.0,12-17,Féminin,Rural,Kédougou,Saraya
